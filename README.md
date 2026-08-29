@@ -97,8 +97,7 @@ Privacy-preserving payment system using stealth addresses on top of BitGo MPC wa
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sarthakavahd&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthakavahd&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc" height="165" />
+
 
 <img src="https://streak-stats.demolab.com?user=sarthakavahd&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc" />
 
