@@ -43,7 +43,7 @@ const sarthakAvhad = {
 Automated test case generation and validation for Python source code. Upload a file or paste a user story, generate unit and edge-case tests, execute them with pytest, and view coverage metrics — all from a single interface.
 
 <a href="https://github.com/sarthakavahd/TEAM-DEPLOY-OR-DIE">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthakavahd&repo=TEAM-DEPLOY-OR-DIE&theme=nord&border_color=7dd3fc&title_color=7dd3fc" />
+ 
 </a>
 
 | Layer      | Technology                          |
