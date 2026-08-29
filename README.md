@@ -30,7 +30,6 @@ const sarthakAvhad = {
     "TEAM-DEPLOY-OR-DIE — AI-powered test generation platform 🧪",
     "stealth-pay — Privacy-preserving payments with stealth addresses 🔐",
   ],
-  status: "75% Full Stack ⚡ 25% Blockchain",
   openTo: ["Full-time roles 💼", "Freelance / Contract work 🤝", "Collaborations 🚀"],
 };
 ```
