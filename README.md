@@ -30,7 +30,6 @@ const sarthakAvhad = {
     "TEAM-DEPLOY-OR-DIE — AI-powered test generation platform 🧪",
     "stealth-pay — Privacy-preserving payments with stealth addresses 🔐",
   ],
-  status: "75% Full Stack ⚡ 25% Blockchain",
   openTo: ["Full-time roles 💼", "Freelance / Contract work 🤝", "Collaborations 🚀"],
 };
 ```
@@ -51,10 +50,9 @@ const sarthakAvhad = {
 
 ### 🧪 TEAM-DEPLOY-OR-DIE
 
-Automated test case generation and validation for Python source code. Upload a file or paste a user story, generate unit and edge-case tests, execute them with pytest, and view coverage metrics — all from a single interface.
+Automated test case generation and validation for Python source code. Upload a file or paste a user story, generate unit and edge-case tests, execute them with pytest, and view coverage metrics,all from a single interface.
 
 <a href="https://github.com/sarthakavahd/TEAM-DEPLOY-OR-DIE">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthakavahd&repo=TEAM-DEPLOY-OR-DIE&theme=nord&border_color=34d399&title_color=34d399&icon_color=34d399&bg_color=0D1117" width="100%"/>
 </a>
 
 | Layer | Technology |
@@ -76,7 +74,7 @@ Automated test case generation and validation for Python source code. Upload a f
 Privacy-preserving payment system using stealth addresses on top of BitGo MPC wallets and Supabase.
 
 <a href="https://github.com/sarthakavahd/stealth-pay">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthakavahd&repo=stealth-pay&theme=nord&border_color=34d399&title_color=34d399&icon_color=34d399&bg_color=0D1117" width="100%"/>
+ 
 </a>
 
 | Layer | Technology |
