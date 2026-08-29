@@ -14,7 +14,7 @@
 
 <br>
 
-## 🙋 Who I Am
+MY INFO  ⬇
 
 ```typescript
 const sarthakAvhad = {
@@ -35,7 +35,7 @@ const sarthakAvhad = {
 
 <br>
 
-## 🚀 Featured Projects
+Featured Projects
 
 ### TEAM-DEPLOY-OR-DIE
 
