@@ -8,8 +8,7 @@
 
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Work-7dd3fc?style=for-the-badge&logo=briefcase&logoColor=black)
 
-![Profile Views](https://komarev.com/ghpvc/?username=sarthakavahd&color=7dd3fc&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/sarthakavahd?style=for-the-badge&color=7dd3fc&logo=github)
+
 
 </div>
 
