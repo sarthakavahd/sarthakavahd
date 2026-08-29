@@ -1,20 +1,24 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=200&section=header&text=Sarthak%20Avhad&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Web3%20Developer&descAlignY=55&descSize=18)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:34d399,100:059669&height=280&section=header&text=Sarthak%20Avhad&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Web3%20Developer&descAlignY=55&descSize=22)
 
 <a href="https://github.com/sarthakavahd">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+and+Web3+;Building+with+React%2C+Next.js+%26+Node.js;+Web3%2C+Solidity+%26+Stealth+Addresses;Open+to+Work+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=100&lines=Full+Stack+Developer+and+Web3+Developer;Building+with+React%2C+Next.js+%26+Node.js;Exploring+Web3%2C+Solidity+%26+Stealth+Addresses;Currently+%F0%9F%9A%80+Open+to+Work" alt="Typing SVG" />
 </a>
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-7dd3fc?style=for-the-badge&logo=briefcase&logoColor=black)
+<br>
 
+![Open to Work](https://img.shields.io/badge/OPEN%20TO%20WORK-34d399?style=for-the-badge&logo=briefcase&logoColor=black&labelColor=059669)
+![Profile Views](https://komarev.com/ghpvc/?username=sarthakavahd&color=059669&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/sarthakavahd?style=for-the-badge&color=059669&logo=github&label=FOLLOWERS&labelColor=34d399)
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34d399,100:059669&height=3&width=1000" />
 
 </div>
 
 <br>
 
-MY INFO  ⬇
+## 🙋 MY INFO
 
 ```typescript
 const sarthakAvhad = {
@@ -25,86 +29,140 @@ const sarthakAvhad = {
     backend: ["Node.js", "FastAPI", "Express", "REST APIs", "Microservices"],
   },
   launchedProjects: [
-    "TEAM-DEPLOY-OR-DIE — AI-powered test generation platform",
-    "stealth-pay — Privacy-preserving payments with stealth addresses",
+    "TEAM-DEPLOY-OR-DIE — AI-powered test generation platform 🧪",
+    "stealth-pay — Privacy-preserving payments with stealth addresses 🔐",
   ],
-  status: "75% Full Stack, 25% Blockchain",
-  openTo: ["Full-time roles", "Freelance / Contract work", "Collaborations"],
+  status: "75% Full Stack ⚡ 25% Blockchain",
+  openTo: ["Full-time roles 💼", "Freelance / Contract work 🤝", "Collaborations 🚀"],
 };
 ```
 
 <br>
 
-FEATURED PROJECTS   ⬇
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34d399,100:059669&height=3&width=1000" />
+</div>
 
-### TEAM-DEPLOY-OR-DIE
+<br>
+
+## 🚀 FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 TEAM-DEPLOY-OR-DIE
 
 Automated test case generation and validation for Python source code. Upload a file or paste a user story, generate unit and edge-case tests, execute them with pytest, and view coverage metrics — all from a single interface.
 
 <a href="https://github.com/sarthakavahd/TEAM-DEPLOY-OR-DIE">
- 
+
 </a>
 
-| Layer      | Technology                          |
-|------------|--------------------------------------|
-| Frontend   | React / Next.js                      |
-| Backend    | FastAPI, Python                      |
-| Testing    | pytest, pytest-cov                   |
+| Layer | Technology |
+|---|---|
+| Frontend | React / Next.js |
+| Backend | FastAPI, Python |
+| Testing | pytest, pytest-cov |
 
-🔗 [Live](https://team-deploy-or-die.vercel.app/) &nbsp;|&nbsp; 💻 [Code](https://github.com/sarthakavahd/TEAM-DEPLOY-OR-DIE)
+<p>
+<a href="https://team-deploy-or-die.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-34d399?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="https://github.com/sarthakavahd/TEAM-DEPLOY-OR-DIE"><img src="https://img.shields.io/badge/CODE-059669?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
 
-<br>
+</td>
+<td width="50%" valign="top">
 
-### STEALTH-PAY
+### 🔐 STEALTH-PAY
 
 Privacy-preserving payment system using stealth addresses on top of BitGo MPC wallets and Supabase.
 
 <a href="https://github.com/sarthakavahd/stealth-pay">
-
+ 
 </a>
 
-| Layer      | Technology                          |
-|------------|--------------------------------------|
-| Frontend   | Next.js                              |
-| Backend    | Node.js                              |
-| Wallets    | BitGo MPC                            |
-| Database   | Supabase                             |
+| Layer | Technology |
+|---|---|
+| Frontend | Next.js |
+| Backend | Node.js |
+| Wallets | BitGo MPC |
+| Database | Supabase |
 
-🔗 [Live](https://stealth-address-payment-system-web-weld.vercel.app/) &nbsp;|&nbsp; 💻 [Code](https://github.com/sarthakavahd/stealth-pay)
+<p>
+<a href="https://stealth-address-payment-system-web-weld.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-34d399?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="https://github.com/sarthakavahd/stealth-pay"><img src="https://img.shields.io/badge/CODE-059669?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34d399,100:059669&height=3&width=1000" />
+</div>
 
 <br>
 
 ## 🛠️ TECH STACK
 
+<div align="center">
+
 **Languages**
 
-![Skills](https://skillicons.dev/icons?i=ts,js,py,cpp)
+![Skills](https://skillicons.dev/icons?i=ts,js,py,cpp&theme=dark)
 
 **Frontend**
 
-![Skills](https://skillicons.dev/icons?i=react,nextjs,tailwind)
+![Skills](https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark)
 
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 
 **Backend / Infra**
 
-![Skills](https://skillicons.dev/icons?i=nodejs,fastapi,express)
+![Skills](https://skillicons.dev/icons?i=nodejs,fastapi,express&theme=dark)
+
+</div>
 
 <br>
 
-## 📊 GitHub Stats
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34d399,100:059669&height=3&width=1000" />
+</div>
+
+<br>
+
+## 📊 GITHUB STATS
 
 <div align="center">
 
-
-
-<img src="https://streak-stats.demolab.com?user=sarthakavahd&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc" />
-
-
+<img src="https://github-readme-stats.vercel.app/api?username=sarthakavahd&show_icons=true&theme=nord&border_color=34d399&title_color=34d399&icon_color=34d399&bg_color=0D1117&hide_border=false" height="175" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthakavahd&layout=compact&theme=nord&border_color=34d399&title_color=34d399&bg_color=0D1117&hide_border=false" height="175" />
 
 <br>
 
-## 🔗 Connect With Me
+<img src="https://streak-stats.demolab.com?user=sarthakavahd&theme=nord&border=34d399&ring=34d399&fire=34d399&background=0D1117" />
+
+<br>
+
+<img src="https://github-profile-trophy.vercel.app/?username=sarthakavahd&no-frame=true&no-bg=true&theme=nord&row=1&column=7" />
+
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sarthakavahd&theme=react-dark&color=34d399&line=34d399&point=ffffff&area=true&area_color=059669&hide_border=true" width="100%"/>
+
+</div>
+
+<br>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34d399,100:059669&height=3&width=1000" />
+</div>
+
+<br>
+
+## 🔗 CONNECT WITH ME
 
 <div align="center">
 
@@ -115,4 +173,4 @@ Privacy-preserving payment system using stealth addresses on top of BitGo MPC wa
 
 <br>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=7dd3fc&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:34d399,100:059669&height=150&section=footer)
