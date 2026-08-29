@@ -53,7 +53,7 @@ const sarthakAvhad = {
 Automated test case generation and validation for Python source code. Upload a file or paste a user story, generate unit and edge-case tests, execute them with pytest, and view coverage metrics — all from a single interface.
 
 <a href="https://github.com/sarthakavahd/TEAM-DEPLOY-OR-DIE">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthakavahd&repo=TEAM-DEPLOY-OR-DIE&theme=nord&border_color=34d399&title_color=34d399&icon_color=34d399&bg_color=0D1117" width="100%"/>
+  
 </a>
 
 | Layer | Technology |
@@ -75,7 +75,7 @@ Automated test case generation and validation for Python source code. Upload a f
 Privacy-preserving payment system using stealth addresses on top of BitGo MPC wallets and Supabase.
 
 <a href="https://github.com/sarthakavahd/stealth-pay">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthakavahd&repo=stealth-pay&theme=nord&border_color=34d399&title_color=34d399&icon_color=34d399&bg_color=0D1117" width="100%"/>
+
 </a>
 
 | Layer | Technology |
@@ -131,8 +131,6 @@ Privacy-preserving payment system using stealth addresses on top of BitGo MPC wa
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sarthakavahd&show_icons=true&theme=nord&border_color=34d399&title_color=34d399&icon_color=34d399&bg_color=0D1117&hide_border=false" height="175" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthakavahd&layout=compact&theme=nord&border_color=34d399&title_color=34d399&bg_color=0D1117&hide_border=false" height="175" />
 
 <br>
 
@@ -140,11 +138,6 @@ Privacy-preserving payment system using stealth addresses on top of BitGo MPC wa
 
 <br>
 
-<img src="https://github-profile-trophy.vercel.app/?username=sarthakavahd&no-frame=true&no-bg=true&theme=nord&row=1&column=7" />
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sarthakavahd&theme=react-dark&color=34d399&line=34d399&point=ffffff&area=true&area_color=059669&hide_border=true" width="100%"/>
 
 </div>
 
