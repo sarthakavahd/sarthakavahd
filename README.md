@@ -3,7 +3,7 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:34d399,100:059669&height=280&section=header&text=Sarthak%20Avhad&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Web3%20Developer&descAlignY=55&descSize=22)
 
 <a href="https://github.com/sarthakavahd">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=100&lines=Full+Stack+Developer+and+Web3+Developer;Building+with+React%2C+Next.js+%26+Node.js;Exploring+Web3%2C+Solidity+%26+Stealth+Addresses;Currently+%F0%9F%9A%80+Open+to+Work" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=34D399&center=true&vCenter=true&multiline=true&repeat=false&width=750&height=160&lines=Full+Stack+Developer+and+Web3+Developer;Building+with+React%2C+Next.js+%26+Node.js;Exploring+Web3%2C+Solidity+%26+Stealth+Addresses" alt="Typing SVG" />
 </a>
 
 <br>
@@ -56,7 +56,7 @@ const sarthakAvhad = {
 Automated test case generation and validation for Python source code. Upload a file or paste a user story, generate unit and edge-case tests, execute them with pytest, and view coverage metrics — all from a single interface.
 
 <a href="https://github.com/sarthakavahd/TEAM-DEPLOY-OR-DIE">
-
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthakavahd&repo=TEAM-DEPLOY-OR-DIE&theme=nord&border_color=34d399&title_color=34d399&icon_color=34d399&bg_color=0D1117" width="100%"/>
 </a>
 
 | Layer | Technology |
@@ -78,7 +78,7 @@ Automated test case generation and validation for Python source code. Upload a f
 Privacy-preserving payment system using stealth addresses on top of BitGo MPC wallets and Supabase.
 
 <a href="https://github.com/sarthakavahd/stealth-pay">
- 
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthakavahd&repo=stealth-pay&theme=nord&border_color=34d399&title_color=34d399&icon_color=34d399&bg_color=0D1117" width="100%"/>
 </a>
 
 | Layer | Technology |
@@ -113,11 +113,17 @@ Privacy-preserving payment system using stealth addresses on top of BitGo MPC wa
 
 ![Skills](https://skillicons.dev/icons?i=ts,js,py,cpp&theme=dark)
 
+<br>
+
 **Frontend**
 
 ![Skills](https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark)
 
+<br>
+
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+
+<br>
 
 **Backend / Infra**
 
