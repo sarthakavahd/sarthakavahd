@@ -61,7 +61,7 @@ Automated test case generation and validation for Python source code. Upload a f
 Privacy-preserving payment system using stealth addresses on top of BitGo MPC wallets and Supabase.
 
 <a href="https://github.com/sarthakavahd/stealth-pay">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sarthakavahd&repo=stealth-pay&theme=nord&border_color=7dd3fc&title_color=7dd3fc" />
+
 </a>
 
 | Layer      | Technology                          |
