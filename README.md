@@ -35,7 +35,7 @@ const sarthakAvhad = {
 
 <br>
 
-Featured Projects
+FEATURED PROJECTS   ⬇
 
 ### TEAM-DEPLOY-OR-DIE
 
@@ -55,7 +55,7 @@ Automated test case generation and validation for Python source code. Upload a f
 
 <br>
 
-### stealth-pay
+### STEALTH-PAY
 
 Privacy-preserving payment system using stealth addresses on top of BitGo MPC wallets and Supabase.
 
@@ -74,7 +74,7 @@ Privacy-preserving payment system using stealth addresses on top of BitGo MPC wa
 
 <br>
 
-## 🛠️ Tech Stack
+## 🛠️ TECH STACK
 
 **Languages**
 
