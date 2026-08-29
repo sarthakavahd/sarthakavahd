@@ -3,7 +3,7 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:34d399,100:059669&height=280&section=header&text=Sarthak%20Avhad&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Web3%20Developer&descAlignY=55&descSize=22)
 
 <a href="https://github.com/sarthakavahd">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=34D399&center=true&vCenter=true&multiline=true&repeat=false&width=750&height=160&lines=Full+Stack+Developer+and+Web3+Developer;Building+with+React%2C+Next.js+%26+Node.js;Exploring+Web3%2C+Solidity+%26+Stealth+Addresses" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=34D399&center=true&vCenter=true&multiline=true&repeat=false&width=750&height=160&lines=Full+Stack+Developer+and+Web3+Developer;Building+with+React%2C+Next.js+%26+Node.js;Working+with+Web3%2C+Solidity+%26+Stealth+Addresses" alt="Typing SVG" />
 </a>
 
 <br>
