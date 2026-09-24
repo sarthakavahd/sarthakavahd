@@ -1,163 +1,190 @@
-<div align="center">
+<!-- ===================== HEADER ===================== -->
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:34d399,100:059669&height=160&section=header&text=Sarthak%20Avhad&fontSize=45&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Web3%20Developer&descAlignY=62&descSize=15)
+<h1 align="center">
+  Hi 👋, I'm Sarthak Avhad
+</h1>
 
-<a href="https://github.com/sarthakavahd">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=34D399&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=110&lines=Full+Stack+Developer+and+Web3+Developer;Building+with+React%2C+Next.js+%26+Node.js;Skilled+in+Web3%2C+Solidity+%26+Stealth+Addresses" alt="Typing SVG" />
-</a>
+<h3 align="center">
+  Software Developer • Full-Stack Developer • Web3 Enthusiast
+</h3>
 
-![Open to Work](https://img.shields.io/badge/OPEN%20TO%20WORK-34d399?style=for-the-badge&logo=briefcase&logoColor=black&labelColor=059669)
-![Profile Views](https://komarev.com/ghpvc/?username=sarthakavahd&color=059669&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/sarthakavahd?style=for-the-badge&color=059669&logo=github&label=FOLLOWERS&labelColor=34d399)
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34d399,100:059669&height=3&width=1000" />
-
-</div>
-
-<br>
-
-## 🙋 MY INFO
-
-```typescript
-const sarthakAvhad = {
-  title: "Full Stack Developer | Blockchain Enthusiast",
-  stack: {
-    languages: ["TypeScript", "JavaScript", "Python", "C++"],
-    frontend: ["React", "Next.js", "Tailwind CSS", "shadcn/ui"],
-    backend: ["Node.js", "FastAPI", "Express", "REST APIs", "Microservices"],
-  },
-  launchedProjects: [
-    "TEAM-DEPLOY-OR-DIE — AI-powered test generation platform 🧪",
-    "stealth-pay — Privacy-preserving payments with stealth addresses 🔐",
-  ],
-  openTo: ["Full-time roles 💼", "Freelance / Contract work 🤝", "Collaborations 🚀"],
-};
-```
-
-<br>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34d399,100:059669&height=3&width=1000" />
-</div>
-
-<br>
-
-## 🚀 FEATURED PROJECTS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧪 TEAM-DEPLOY-OR-DIE
-
-Automated test case generation and validation for Python source code. Upload a file or paste a user story, generate unit and edge-case tests, execute them with pytest, and view coverage metrics — all from a single interface.
-
-<a href="https://github.com/sarthakavahd/TEAM-DEPLOY-OR-DIE">
-  
-</a>
-
-| Layer | Technology |
-|---|---|
-| Frontend | React / Next.js |
-| Backend | FastAPI, Python |
-| Testing | pytest, pytest-cov |
-
-<p>
-<a href="https://team-deploy-or-die.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-34d399?style=for-the-badge&logo=vercel&logoColor=black"/></a>
-<a href="https://github.com/sarthakavahd/TEAM-DEPLOY-OR-DIE"><img src="https://img.shields.io/badge/CODE-059669?style=for-the-badge&logo=github&logoColor=white"/></a>
+<p align="center">
+  <a href="https://github.com/sarthak-avhad-25">
+    <img src="https://img.shields.io/github/followers/sarthak-avhad-25?label=Followers&style=for-the-badge" />
+  </a>
+  <a href="https://github.com/sarthak-avhad-25">
+    <img src="https://komarev.com/ghpvc/?username=sarthak-avhad-25&style=for-the-badge&color=blueviolet" />
+  </a>
 </p>
 
-</td>
-<td width="50%" valign="top">
+---
 
-### 🔐 STEALTH-PAY
+## 🚀 About Me
 
-Privacy-preserving payment system using stealth addresses on top of BitGo MPC wallets and Supabase.
+🎓 Master's student in **Blockchain Technology**
 
-<a href="https://github.com/sarthakavahd/stealth-pay">
+💻 Passionate about building **full-stack web applications**
 
-</a>
+⛓️ Exploring **Web3, Blockchain, Smart Contracts & DeFi**
 
-| Layer | Technology |
-|---|---|
-| Frontend | Next.js |
-| Backend | Node.js |
-| Wallets | BitGo MPC |
-| Database | Supabase |
+🤖 Interested in **AI-powered applications**
+
+🧠 Currently improving my **DSA & problem-solving skills**
+
+⚡ I enjoy turning ideas into real, usable products.
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
 
 <p>
-<a href="https://stealth-address-payment-system-web-weld.vercel.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-34d399?style=for-the-badge&logo=vercel&logoColor=black"/></a>
-<a href="https://github.com/sarthakavahd/stealth-pay"><img src="https://img.shields.io/badge/CODE-059669?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,python,cpp,solidity,rust" />
 </p>
 
-</td>
-</tr>
-</table>
+### Frontend
 
-<br>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
+</p>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34d399,100:059669&height=3&width=1000" />
-</div>
+### Backend & Database
 
-<br>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,supabase" />
+</p>
 
-## 🛠️ TECH STACK
+### Blockchain & Web3
 
-<table>
-<tr>
-<td width="140"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=ts,js,py,cpp&theme=dark" /></td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" /> &nbsp;<img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" /></td>
-</tr>
-<tr>
-<td><b>Backend / Infra</b></td>
-<td><img src="https://skillicons.dev/icons?i=nodejs,fastapi,express&theme=dark" /></td>
-</tr>
-</table>
+<p>
+  <img src="https://skillicons.dev/icons?i=solidity,rust" />
+</p>
 
-<br>
+- Smart Contracts
+- Web3.js
+- DeFi
+- MPC Wallets
+- Stealth Addresses
+- EIP-5564
+- secp256k1
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34d399,100:059669&height=3&width=1000" />
-</div>
+### Tools
 
-<br>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma,docker" />
+</p>
 
-## 📊 GITHUB STATS
+---
 
-<div align="center">
+## 🔥 Featured Projects
 
+### 🤖 TestGen-AI
 
-<br>
+AI-powered automated test case generation platform built during the Capgemini Buildathon.
 
-<img src="https://streak-stats.demolab.com?user=sarthakavahd&theme=nord&border=34d399&ring=34d399&fire=34d399&background=0D1117" />
+**Tech:** Next.js • React • TypeScript • AI
 
-<br>
+🔗 [Live Project](https://team-deploy-or-die.vercel.app/)
 
+---
 
-</div>
+### 💳 StealthPay
 
-<br>
+Privacy-preserving payment system using stealth addresses and MPC wallets.
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34d399,100:059669&height=3&width=1000" />
-</div>
+**Tech:** TypeScript • Node.js • MPC • Web3 • Supabase
 
-<br>
+🔗 [Repository](https://github.com/sarthak-avhad-25/stealth-pay)
 
-## 🔗 CONNECT WITH ME
+---
 
-<div align="center">
+### 🎵 PlugIn
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarthak-avhad-391023321/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avhadsarthak908@gmail.com)
+A modern music streaming web application with search, playlists and music playback.
 
-</div>
+**Tech:** Next.js • React • TypeScript • Tailwind CSS • YouTube API
 
-<br>
+🔗 [Live Project](https://plug-in-weld.vercel.app/)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:34d399,100:059669&height=150&section=footer)
+---
+
+### 🌐 Personal Portfolio
+
+Modern developer portfolio showcasing my projects, skills and experience.
+
+**Tech:** Next.js • React • TypeScript • Tailwind CSS
+
+🔗 [GitHub](https://github.com/sarthak-avhad-25/my-portfolio)
+
+---
+
+### 🏎️ Porsche Website
+
+A Porsche-inspired web experience built to experiment with modern frontend design and animations.
+
+**Tech:** Next.js • React • TypeScript • Tailwind CSS
+
+🔗 [Repository](https://github.com/sarthak-avhad-25/porsche)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=sarthak-avhad-25&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    height="180"
+  />
+
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthak-avhad-25&layout=compact&theme=tokyonight&hide_border=true"
+    height="180"
+  />
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img 
+    src="https://streak-stats.demolab.com?user=sarthak-avhad-25&theme=tokyonight&hide_border=true"
+  />
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img 
+    src="https://github-profile-trophy.vercel.app/?username=sarthak-avhad-25&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5"
+  />
+</p>
+
+---
+
+## 🧠 Currently Learning
+
+```text
+DSA
+ ├── Arrays
+ ├── Strings
+ ├── Linked Lists
+ ├── Trees
+ ├── Graphs
+ └── Dynamic Programming
+
+Web Development
+ ├── Next.js
+ ├── TypeScript
+ ├── Backend Development
+ └── System Design
+
+Blockchain
+ ├── Solidity
+ ├── Rust
+ ├── Smart Contracts
+ ├── DeFi
+ └── Zero-Knowledge Proofs
